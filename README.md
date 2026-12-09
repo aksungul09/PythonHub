@@ -1,5 +1,10 @@
-# Python Learning Hub (BE101a)
+# Python Learning Hub
 
-A static site: no build step. Deploy this folder as-is on Vercel (Framework preset: "Other", no build command, output directory: the folder root).
+An interactive study site for BE101 Intro to Programming (Python), covering lectures 2–11.
 
-Progress is saved in the visitor's own browser (localStorage). Python runs in the browser via Pyodide, loaded from cdn.jsdelivr.net.
+- Theory notes for each module
+- Quizzes, flashcards and mock exams
+- Coding practice that runs Python in your browser
+- A weak-topics tracker that saves progress in your browser
+
+Plain HTML/JS with no build step, deployed on Vercel.
